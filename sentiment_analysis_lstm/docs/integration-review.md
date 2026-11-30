@@ -81,9 +81,9 @@ Trạng thái: source ZIP đã review và unit test độc lập pass; chưa đ�
 - Validation: stratified 20% từ 25,000 train -> 20,000 train + 5,000 validation.
 - Vocabulary chỉ fit trên train; validation/test không fit lại.
 - PAD=0, UNK=1.
-- Max vocabulary mặc định 30,000; max sequence length 300.
+- Max vocabulary mặc định 30,000; max sequence length 384.
 - Device mặc định auto; CUDA được ưu tiên khi khả dụng.
-- AMP mặc định false cho đến khi training loop của Thành Phát xác nhận hỗ trợ an toàn.
+- AMP được bật để kiểm thử trên CUDA; chỉ bật thực tế khi device là CUDA và phải có smoke test AMP thành công. CPU fallback dùng FP32.
 
 ## 6. Những gì chưa được xác nhận
 
