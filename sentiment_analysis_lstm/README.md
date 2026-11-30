@@ -24,13 +24,13 @@ Bài tập lớn phân loại cảm xúc tích cực/tiêu cực trong IMDb movi
 
 ## Môi trường
 
-Khuyến nghị Python 3.12+ phù hợp với phiên bản PyTorch được nhóm kiểm thử. Trên máy Windows có RTX 3050, cài PyTorch CUDA 12.8 trước:
+Môi trường mục tiêu: Python 3.14 trên Windows và NVIDIA RTX 3050 6GB. Cần kiểm tra phiên bản PyTorch wheel hỗ trợ đúng Python/CUDA trước khi cài; không coi Python 3.13 test hiện tại là bằng chứng tương thích Python 3.14. Trên máy Windows có RTX 3050, cài PyTorch CUDA 12.8 trước:
 
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip
-python -m pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cu128
+python -m pip install torch --index-url https://download.pytorch.org/whl/cu128
 python -m pip install -r requirements.txt
 ```
 
@@ -73,7 +73,7 @@ python -m scripts.export_khang_manifest --manifest data/processed/split_manifest
 - Seed mặc định = 42.
 - Validation lấy stratified 20% từ tập train: 20,000 train / 5,000 validation / 25,000 test trên full IMDb.
 - Vocabulary chỉ fit trên train; validation/test chỉ transform.
-- Các model phải dùng cùng split, tokenizer, vocabulary và max sequence length khi so sánh.
+- Các model phải dùng cùng split, tokenizer, vocabulary và max sequence length (mặc định 384) khi so sánh. AMP bật để kiểm thử trên CUDA và tự fallback khi CPU.
 
 ## Git và artifact
 Dataset gốc, file GloVe, checkpoint lớn, TensorBoard event logs và secrets không commit lên GitHub. Chỉ cập nhật số liệu báo cáo sau khi có lần chạy thực tế và lưu artifact có thể kiểm chứng.
