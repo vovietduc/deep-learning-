@@ -83,3 +83,4 @@ tensorboard --logdir runs
 
 - 28/11/2026: tạo branch chuẩn hóa; cập nhật config, seed, device, TensorBoard helpers, runner, default config, tests, docs; đưa module preprocessing của Duy Căn vào branch; thêm adapter cho API pipeline Quốc Anh và exporter manifest cho Khang.
 - 28/11/2026: review ZIP Quốc Anh và Khang; kiểm thử độc lập trên source ZIP. Chưa xác nhận end-to-end trên branch tích hợp.
+\n- 01/12/2026: chốt Python 3.14, RTX 3050/CUDA 12.8, max_sequence_length=384, AMP test; cập nhật ProjectConfig/default.yaml/README và thêm phase1-source-audit.md. Chưa port toàn bộ source ZIP và chưa xác nhận GPU smoke trên máy chính.\n
