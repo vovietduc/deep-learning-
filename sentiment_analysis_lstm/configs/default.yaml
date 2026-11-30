@@ -2,7 +2,7 @@
 data:
   root_dir: data
   max_vocab_size: 30000
-  max_sequence_length: 300
+  max_sequence_length: 384
   validation_size: 0.2
   lowercase: true
   min_freq: 2
@@ -23,7 +23,7 @@ runtime:
   device: auto
   num_workers: 0
   deterministic: true
-  amp: false
+  amp: true
 paths:
   report_dir: reports
   checkpoint_dir: models
