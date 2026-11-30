@@ -25,7 +25,7 @@ class ProjectConfig:
     validation_size: float = 0.2
     batch_size: int = 64
     max_vocab_size: int = 30_000
-    max_sequence_length: int = 300
+    max_sequence_length: int = 384
     embedding_dim: int = 100
     hidden_dim: int = 128
     num_layers: int = 1
@@ -37,7 +37,7 @@ class ProjectConfig:
     min_freq: int = 2
     lowercase: bool = True
     device: str = "auto"
-    amp: bool = False
+    amp: bool = True
     bidirectional: bool = False
     pretrained_embeddings: bool = False
 
