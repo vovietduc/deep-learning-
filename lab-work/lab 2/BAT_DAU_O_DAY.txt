@@ -1,0 +1,9 @@
+LAB 2 — BẢN CẬP NHẬT DOCS CHO GITHUB
+
+1. Đọc docs/README.md để xem cấu trúc tài liệu.
+2. Điền tên/MSSV/lớp/giảng viên trong docs/labs2-description.md và báo cáo. Xác nhận phân công trong docs/plan-progress.status.md.
+3. Làm theo HUONG_DAN_PUSH_GITHUB.md để đưa docs lên repo hiện có, không tạo repo Git rỗng từ ZIP.
+4. Thuyết trình bằng report/BAO_CAO_PRACTICE_2.html; demo notebook PRACTICE_2_HOAN_CHINH.ipynb phần 1–4.
+5. Notebook này clone main từ GitHub, KHÔNG yêu cầu upload ZIP. Giữ RUN_NEW_EXPERIMENTS=False khi xem kết quả.
+6. ZIP KHÔNG có dataset/checkpoint. Test tham chiếu: ResNet 82,88%; DenseNet 84,61%; fine-tuning 90,05%.
+7. Xem KIEM_TRA_BO_SUNG.md về kiểm tra và những chỗ nhóm còn cần điền.

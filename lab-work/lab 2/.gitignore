@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+data/
+cache/
+results/*/best.pt
+
+# Allow the five small evidence logs even if the parent repo ignores TensorBoard.
+!results/*/tensorboard/
+!results/*/tensorboard/*
+*.tar.gz
+*.pt
+*.pth
