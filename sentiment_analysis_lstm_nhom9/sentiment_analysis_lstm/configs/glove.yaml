@@ -1,0 +1,32 @@
+# Cấu hình chung. Các file lstm/gru/bilstm/glove dùng cùng split, tokenizer, vocabulary
+# và hyperparameter huấn luyện để so sánh công bằng; chỉ khác phần model.
+name: glove
+seed: 42
+data:
+  raw_dir: data/raw/aclImdb
+  processed_dir: data/processed
+  val_ratio: 0.2
+  max_length: 384
+  min_freq: 2
+  max_vocab_size: 20000
+  lowercase: true
+  keep_punctuation: true
+  padding: post
+  truncating: post
+model:
+  type: glove
+  embedding_dim: 100
+  hidden_dim: 128
+  num_layers: 1
+  dropout: 0.5
+  glove_path: data/raw/glove/glove.6B.100d.txt
+  freeze_embeddings: false
+train:
+  epochs: 10
+  batch_size: 64
+  learning_rate: 0.001
+  grad_clip: 1.0
+  early_stopping_patience: 3
+  device: auto
+  tensorboard: true
+  amp: true

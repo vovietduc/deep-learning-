@@ -1,0 +1,12 @@
+DATA AUDIT: PASS
+root: data\raw\aclImdb
+subset mode: False
+
+[PASS] structure     train/test x neg/pos directories found
+[PASS] counts        12500 reviews per class/split
+[PASS] balance       neg == pos in every split
+[PASS] empty         no empty files
+[PASS] encoding      all files are valid UTF-8
+[PASS] label_rating  ratings match folders (neg<=4, pos>=7)
+[WARN] duplicates    92 duplicated review texts inside train
+[WARN] train_test    123 review texts appear in both train and test

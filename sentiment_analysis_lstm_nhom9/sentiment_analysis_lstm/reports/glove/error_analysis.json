@@ -1,0 +1,126 @@
+{
+  "false_positive": [
+    {
+      "index": 5603,
+      "prob_positive": 0.9983,
+      "n_words": 264,
+      "text": "I went to see this 3 nights ago here in Cork, Ireland. It was the world premiere of it, in the tiny cinema in the Triskel Arts Centre as part of the Cork Film Festival.<br /><br />I found \"Strange Fruit\" to be an excellent movie. It is a bit rough around the edges, but for a low-budget movie that is"
+    },
+    {
+      "index": 4022,
+      "prob_positive": 0.9976,
+      "n_words": 203,
+      "text": "This film derives from a Long Running ITV sitcom by the same name.The Sitcom lasted for half a decade roughly and brought to our screens Rigsby,Phillip,Alan,Mrs Jones & Vienna.<br /><br />Then in 1980 The film version hit the Cinemas.Now when it did,sadly Richard Beckinsale had passed away & was rep"
+    },
+    {
+      "index": 465,
+      "prob_positive": 0.9966,
+      "n_words": 323,
+      "text": "\"Yesterday\" as a movie, is hard to rate. The cinematography is excellent and deserves a 9/10. The story is gritty and real and does not compromise. But the translation of the story to the screen through the actors did not match the camera work.<br /><br />As a person who was born and raised in Centr"
+    },
+    {
+      "index": 2367,
+      "prob_positive": 0.9939,
+      "n_words": 79,
+      "text": "This movie was pure genius. John Waters is brilliant. It is hilarious and I am not sick of it even after seeing it about 20 times since I bought it a few months ago. The acting is great, although Ricki Lake could have been better. And Johnny Depp is magnificent. He is such a beautiful man and a very"
+    },
+    {
+      "index": 7489,
+      "prob_positive": 0.9927,
+      "n_words": 196,
+      "text": "It's partly bad luck for \"Illuminata\" that it comes out after \"Shakespeare in Love\" as it deals with virtually the same themes of life as art, art as life and the Magic of the Theatre and the same archetypal Foibles of Theater Folk, but a whole lot more ponderously.<br /><br />There are scenes that "
+    },
+    {
+      "index": 7862,
+      "prob_positive": 0.9925,
+      "n_words": 143,
+      "text": "I saw Winnie's Heffalump a couple of days ago. A nice story based on well known characters created by A.A.Milne. Although Winnie, Piglet, Tigger and Rabbit are all present in this animated feature, the main character is Roo this time. He befriends with scary Heffalump who proves to be not scary at a"
+    },
+    {
+      "index": 2160,
+      "prob_positive": 0.9916,
+      "n_words": 121,
+      "text": "I am a longtime fan of the original of this movie (Bella Martha/Mostly Martha), and everything that makes that movie great and enjoyable to watch is missing from this one. I miss the slow pace, the build-up of characters and their style in small gestures, the dominance of lights and moods and moves "
+    },
+    {
+      "index": 1906,
+      "prob_positive": 0.9909,
+      "n_words": 336,
+      "text": "This has to be one of the all time greatest horror movies. Charles Band made the best movie of 96' in this little seen gem. Highly realistic and , incredibly stylised- with a visual flair David Fincher would envy, its not hard to see why Band went on to make such classics as 'Killjoy 2: Deliverance "
+    },
+    {
+      "index": 6522,
+      "prob_positive": 0.99,
+      "n_words": 124,
+      "text": "I have an affection for these twists on British social norms and it is rare that one loses me. But Our Betters did lose me a bit. It's a tale of social climbers and their joy at breaking the rules but personally I found it a little dull. <br /><br />I liked the duchess though she whines a little too"
+    },
+    {
+      "index": 6057,
+      "prob_positive": 0.9894,
+      "n_words": 60,
+      "text": "This is definitely one of the best Kung fu movies in the history of Cinema. The screenplay is really well done (which is not often the case for this type of movies) and you can see that Chuck (in one of his first role)is a great actor. The final fight with the sherif deputy in the bullring is a mast"
+    }
+  ],
+  "false_negative": [
+    {
+      "index": 14986,
+      "prob_positive": 0.0077,
+      "n_words": 246,
+      "text": "Basically an endearingly chintzy and moronic $1.50 version of the nifty early 80's subterranean creature feature favorite \"The Boogens,\" this entertainingly schlocky cheapie centers on a nasty, squirmy, wriggling monster who makes an instant meal out of any unfortunate souls foolhardy enough to go p"
+    },
+    {
+      "index": 16260,
+      "prob_positive": 0.0087,
+      "n_words": 129,
+      "text": "This great film never showed up in my town, so actually I didn't have any opportunity to watch it until the late 80'es when I caught it on German television. I was expecting something of a disaster, and found instead a well-acted grand western with superb location work. The tiny tube couldn't really"
+    },
+    {
+      "index": 21624,
+      "prob_positive": 0.0087,
+      "n_words": 210,
+      "text": "The lovely, yet lethal Alexandra (stunning statuesque blonde beauty Stacie Randall, who looks absolutely smashing in a tight black leather outfit) must find a magic amulet so her evil demonic master Faust can cross over into our dimension. It's up to fearless, rugged cop Jonathan Graves (likable Pet"
+    },
+    {
+      "index": 20403,
+      "prob_positive": 0.0098,
+      "n_words": 225,
+      "text": "I remember this film as the other person that commented said. I recorded over it but wish I had it now just because it had to be one of the worst movies ever. Funny, in a real bad way. I remember the tag line on the box was \"The ultimate frontal lobotomy\". I got it from my mom, who got it from a fri"
+    },
+    {
+      "index": 13931,
+      "prob_positive": 0.0103,
+      "n_words": 184,
+      "text": "E. Elias Merhige's existentialist experiment in the enduring is definitely one hell of a boring watch. This is like something Alexander de Large was forced to watch in \"A Clockwork Orange.\" But, despite just how unwatchable this film really is, it is a success.<br /><br />If you are reading this and"
+    },
+    {
+      "index": 14919,
+      "prob_positive": 0.011,
+      "n_words": 530,
+      "text": "I haven't read the Anne Rice novel that this movie was based on, but who knows, maybe reading the book is cheaper than renting QUEEN OF THE DAMNED and is probably better for your health. It isn't that this movie is necessarily bad for your health, but a book can be very relaxing and certainly exerci"
+    },
+    {
+      "index": 16993,
+      "prob_positive": 0.0119,
+      "n_words": 383,
+      "text": "**SPOILERS AHEAD**<br /><br />It is really unfortunate that a movie so well produced turns out to be<br /><br />such a disappointment. I thought this was full of (silly) clichés and<br /><br />that it basically tried to hard. <br /><br />To the (American) guys out there: how many of you spend your<b"
+    },
+    {
+      "index": 16267,
+      "prob_positive": 0.0122,
+      "n_words": 137,
+      "text": "\"The Deer Hunter's\" success with critics and publics alike led United Artists to give Cimino carte-blanche on \"Heaven's Gate,\" an epic Western about the 1892 Johnson County Wars <br /><br />The elliptical story, about the persecution of lowly European-born farmers by Wyoming's cattle-barons, was a m"
+    },
+    {
+      "index": 20693,
+      "prob_positive": 0.0124,
+      "n_words": 320,
+      "text": "You know the saying \"Curiosity Killed The Cat\"? Well, I have heard so much about this film, from a magazine that named this one of the most shocking movies of all time, my 1001 movies you must see before you die, my sister who saw this at a film festival, and the I love the 70's show on VH1. I just "
+    },
+    {
+      "index": 20875,
+      "prob_positive": 0.0128,
+      "n_words": 74,
+      "text": "This is the only Pauly Shore movie you should ever see. O.K., it's the only one I've ever seen, and I think I've made good choices. I normally find Shore's shtick kind of tired, but he is very funny in this movie. Actually, the script is pretty funny, and Shore doesn't overwhelm the other actors wit"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "accuracy": 0.8992,
+  "precision": 0.8937194255957077,
+  "recall": 0.90616,
+  "f1": 0.8998967188368951,
+  "specificity": 0.89224,
+  "support": 25000,
+  "TP": 11327,
+  "FP": 1347,
+  "TN": 11153,
+  "FN": 1173,
+  "roc_auc": 0.9630855296,
+  "threshold": 0.5,
+  "meta": {
+    "model": "baseline",
+    "description": "TF-IDF (1-2 gram) + Logistic Regression",
+    "n_train": 20000,
+    "n_val": 5000,
+    "n_test": 25000,
+    "val_accuracy": 0.8966,
+    "fit_seconds": 16.36,
+    "n_features": 50000,
+    "config": {
+      "name": "baseline",
+      "seed": 42,
+      "data": {
+        "raw_dir": "data/raw/aclImdb",
+        "processed_dir": "data/processed",
+        "val_ratio": 0.2,
+        "max_length": 384,
+        "min_freq": 2,
+        "max_vocab_size": 20000,
+        "lowercase": true,
+        "keep_punctuation": true,
+        "padding": "post",
+        "truncating": "post",
+        "limit_per_class": null
+      },
+      "model": {
+        "type": "lstm",
+        "embedding_dim": 128,
+        "hidden_dim": 128,
+        "num_layers": 1,
+        "dropout": 0.5,
+        "bidirectional": false,
+        "glove_path": null,
+        "freeze_embeddings": false
+      },
+      "train": {
+        "epochs": 10,
+        "batch_size": 64,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0,
+        "grad_clip": 1.0,
+        "early_stopping_patience": 3,
+        "num_workers": 0,
+        "device": "auto",
+        "tensorboard": true,
+        "amp": true
+      },
+      "baseline": {
+        "max_features": 50000,
+        "ngram_max": 2,
+        "C": 1.0,
+        "max_iter": 1000
+      },
+      "models_dir": "models",
+      "runs_dir": "runs",
+      "reports_dir": "reports"
+    }
+  },
+  "error_rate_by_length": [
+    {
+      "range": "0-100",
+      "n": 3091,
+      "error_rate": 0.0951
+    },
+    {
+      "range": "100-200",
+      "n": 11744,
+      "error_rate": 0.0987
+    },
+    {
+      "range": "200-400",
+      "n": 7018,
+      "error_rate": 0.1039
+    },
+    {
+      "range": "400-800",
+      "n": 2726,
+      "error_rate": 0.1101
+    },
+    {
+      "range": "800-inf",
+      "n": 421,
+      "error_rate": 0.0903
+    }
+  ]
+}

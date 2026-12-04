@@ -1,0 +1,126 @@
+{
+  "false_positive": [
+    {
+      "index": 5603,
+      "prob_positive": 0.9696,
+      "n_words": 264,
+      "text": "I went to see this 3 nights ago here in Cork, Ireland. It was the world premiere of it, in the tiny cinema in the Triskel Arts Centre as part of the Cork Film Festival.<br /><br />I found \"Strange Fruit\" to be an excellent movie. It is a bit rough around the edges, but for a low-budget movie that is"
+    },
+    {
+      "index": 4225,
+      "prob_positive": 0.9608,
+      "n_words": 130,
+      "text": "I must say I was disappointed with this film. Although it is well acted and directed, the underlying story simply plods along too slowly.<br /><br />Granted, in another mood I would have liked it better. I did chuckle a lot, but rarely laughed out loud; and there was actually a sense of suspense to "
+    },
+    {
+      "index": 4246,
+      "prob_positive": 0.9441,
+      "n_words": 93,
+      "text": "This film is without a doubt the worst action film I have ever seen. I am sorry, but it is just pathetic. In fact, the best part of the movie (this movie is supposed to be a serious one) is when a chicken speeds across the road, on foot, at about 100 miles per hour. This pathetic editing mistake mak"
+    },
+    {
+      "index": 10052,
+      "prob_positive": 0.9409,
+      "n_words": 137,
+      "text": "Surrender Cinema has been known for their extremely erotic, almost explicit sci-fi films. While they generally do very well at these (Femalien 1 & 2, Virtual Encounters), this particular entry seems to be just a rehash of old tape. Any number of girls -- some recognizable and others not -- are in th"
+    },
+    {
+      "index": 5281,
+      "prob_positive": 0.9395,
+      "n_words": 109,
+      "text": "i am amazed anyone likes this film. i never walk out of movies, but my friend had to physically stop me from leaving the theater during this insulting disaster. the white characters are saints and the Asian characters are practically nonexistent and worthless to the story. they exist only as objects"
+    },
+    {
+      "index": 2367,
+      "prob_positive": 0.9386,
+      "n_words": 79,
+      "text": "This movie was pure genius. John Waters is brilliant. It is hilarious and I am not sick of it even after seeing it about 20 times since I bought it a few months ago. The acting is great, although Ricki Lake could have been better. And Johnny Depp is magnificent. He is such a beautiful man and a very"
+    },
+    {
+      "index": 10958,
+      "prob_positive": 0.9365,
+      "n_words": 177,
+      "text": "Well I watch tons of movies and this one really sucked ... BIG TIME. I am sure we are all sick and tired of the low budget ploy to make Vampire Movies using some \"Martial Arts Teacher\" turn \"actor\" type of movies. I am also so tired of the guy knowing some form of fighting technique and then able to"
+    },
+    {
+      "index": 2666,
+      "prob_positive": 0.936,
+      "n_words": 134,
+      "text": "First off let me say, If you haven't enjoyed a Van Damme movie since bloodsport, you probably will not like this movie. Most of these movies may not have the best plots or best actors but I enjoy these kinds of movies for what they are. This movie is much better than any of the movies the other acti"
+    },
+    {
+      "index": 1611,
+      "prob_positive": 0.9354,
+      "n_words": 273,
+      "text": "I must have been in a good mood to give this shameful, predictable, embarrassing movie even a 3. What's wrong with it? Let's start with the gratuitous sex although I admit the rotational style of bonking was something I had not seen (nor experienced) before. And I guess they also saved a few bucks b"
+    },
+    {
+      "index": 2524,
+      "prob_positive": 0.9351,
+      "n_words": 282,
+      "text": "Let's face it, a truly awful movie, no...I mean a \"truly\" awful movie, is a rare, strange, and beautiful thing to behold. I admite that there is a special place in my heart for films like Plan 9 From Outer Space, Half Caste, Species, etc. And although I'm giving this film a 1, I highly urge anyone w"
+    }
+  ],
+  "false_negative": [
+    {
+      "index": 16858,
+      "prob_positive": 0.0668,
+      "n_words": 155,
+      "text": "When the movie first started I thought cheesy. The first ten minutes were really boring. After the slow beginning and some of the soap opera antics, I started liking it. The plot was different than anything I had ever seen. Now, was it a horror? Not really. It shouldn't have been classied as a horro"
+    },
+    {
+      "index": 24574,
+      "prob_positive": 0.0715,
+      "n_words": 476,
+      "text": "Five fingers of death: Although previous Shaw Martial Arts epics had shown the influence of the American cowboy genre, none had paid such open tribute to it as this one, especially in the saloon fight scene. And though Shaw Bros. films had borrowed from the Japanese chambara (swordfight) genre befor"
+    },
+    {
+      "index": 15515,
+      "prob_positive": 0.0718,
+      "n_words": 153,
+      "text": "The first episode of 'Man to Man with Dean Learner' that just aired was at least up to scratch with most episodes of 'Garth Marenghi's Darkplace' and had me at \"My Maisonette\". Hope it keeps up the good work of 'faux terribles' on my TV. Richard Ayoade is one of the best in the new breed of \"alterna"
+    },
+    {
+      "index": 22363,
+      "prob_positive": 0.0732,
+      "n_words": 267,
+      "text": "Stupidly beautiful. This movie epitomizes the 'so bad it's good' genre of films. <br /><br />The only two talents in it are Richard Boone and Joan van Ark, and only Boone is any good. It's kind of sad that the man who rose to fame as Paladin should wind up in this ugly pile of celluloid. While he tu"
+    },
+    {
+      "index": 22662,
+      "prob_positive": 0.0734,
+      "n_words": 37,
+      "text": "I don't care if some people voted this movie to be bad. If you want the Truth this is a Very Good Movie! It has every thing a movie should have. You really should Get this one."
+    },
+    {
+      "index": 19727,
+      "prob_positive": 0.0741,
+      "n_words": 175,
+      "text": "My sisters and my cousin(female) forced me to see this chick movie. Its not the kind of movie I would prefer to see, but it really wasn't that bad. I wouldn't want to see this movie, but after watching it I couldn't say it was bad, just not my kind of film. It was very accurate in acting out what wo"
+    },
+    {
+      "index": 18204,
+      "prob_positive": 0.0765,
+      "n_words": 636,
+      "text": "Has the proliferation of relatively high quality shows on the proliferating TV networks made it possible for people to produce, direct, finance and/or star in their own films who might otherwise not have been able to? Is that a good thing? <br /><br />This film does not answer the latter question ei"
+    },
+    {
+      "index": 23650,
+      "prob_positive": 0.078,
+      "n_words": 129,
+      "text": "You can't help but marvel at Hitchcock's early work. \"Saboteur,\" for example, is so slick and quick that it's hard to believe he made this film over 60 years ago. There's some propaganda elements but they're woven into the mystery so well that the thing plays beautifully years later. You also get so"
+    },
+    {
+      "index": 15251,
+      "prob_positive": 0.0803,
+      "n_words": 595,
+      "text": "Should we take the opening shot as a strange frame??? I guess we have to. Anyway two women are behind a closing umbrella, they walk upstairs to the talent agency and we go with them...and then they are never to be seen again. Okay, how come not INSIDE the place, at the piano, or even outside with th"
+    },
+    {
+      "index": 15176,
+      "prob_positive": 0.0805,
+      "n_words": 68,
+      "text": "This picture doesn't have any big explosions or expensive chase sequences. However, it does have really wonderful performances and an exceptional script that puts this at the top of my \"indie-must-see list.\" Taylor Nichols and James Remar are terrific together. The young cast surprised me with reall"
+    }
+  ]
+}
