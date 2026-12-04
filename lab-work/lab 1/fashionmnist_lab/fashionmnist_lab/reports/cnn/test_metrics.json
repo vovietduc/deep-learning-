@@ -1,0 +1,10 @@
+{
+  "model": "cnn",
+  "test_accuracy": 0.922,
+  "test_macro_f1": 0.9214721909207573,
+  "test_loss": 0.23306779823303223,
+  "latency_ms_per_image": 0.3385060001164675,
+  "peak_vram_mb_eval": null,
+  "params_total": 241994,
+  "params_trainable": 241994
+}
