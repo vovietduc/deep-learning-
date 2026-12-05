@@ -1,0 +1,227 @@
+{
+  "root": "C:\\Users\\Admin\\AppData\\Local\\Temp\\imdb_smoke_4_s1j2v1\\aclImdb",
+  "limit_per_class": null,
+  "splits": {
+    "train": {
+      "neg": {
+        "count": 40,
+        "length_mean": 28.07,
+        "length_median": 28.0,
+        "length_min": 10,
+        "length_max": 44,
+        "length_p90": 41.0,
+        "length_p95": 41.0,
+        "html_tag_rate": 0.25
+      },
+      "pos": {
+        "count": 40,
+        "length_mean": 27.68,
+        "length_median": 29.0,
+        "length_min": 10,
+        "length_max": 43,
+        "length_p90": 39.1,
+        "length_p95": 40.0,
+        "html_tag_rate": 0.125
+      }
+    },
+    "test": {
+      "neg": {
+        "count": 40,
+        "length_mean": 26.1,
+        "length_median": 26.0,
+        "length_min": 12,
+        "length_max": 42,
+        "length_p90": 39.0,
+        "length_p95": 40.0,
+        "html_tag_rate": 0.2
+      },
+      "pos": {
+        "count": 40,
+        "length_mean": 28.43,
+        "length_median": 29.0,
+        "length_min": 12,
+        "length_max": 42,
+        "length_p90": 38.2,
+        "length_p95": 40.0,
+        "html_tag_rate": 0.25
+      }
+    }
+  },
+  "train_length_percentiles": {
+    "p50": 28.5,
+    "p75": 35.0,
+    "p90": 40.0,
+    "p95": 41.0,
+    "p99": 43.2
+  },
+  "max_length_coverage": {
+    "max_length": 384,
+    "truncated_rate": 0.0
+  },
+  "top_words_train": {
+    "neg": [
+      [
+        "acting",
+        55
+      ],
+      [
+        "director",
+        54
+      ],
+      [
+        "really",
+        54
+      ],
+      [
+        "plot",
+        53
+      ],
+      [
+        "actor",
+        45
+      ],
+      [
+        "quite",
+        43
+      ],
+      [
+        "characters",
+        42
+      ],
+      [
+        "ending",
+        37
+      ],
+      [
+        "scene",
+        36
+      ],
+      [
+        "script",
+        36
+      ],
+      [
+        "story",
+        29
+      ],
+      [
+        "horrible",
+        17
+      ],
+      [
+        "worst",
+        16
+      ],
+      [
+        "mess",
+        13
+      ],
+      [
+        "awful",
+        12
+      ],
+      [
+        "disappointing",
+        12
+      ],
+      [
+        "dull",
+        11
+      ],
+      [
+        "waste",
+        11
+      ],
+      [
+        "terrible",
+        11
+      ],
+      [
+        "poor",
+        11
+      ]
+    ],
+    "pos": [
+      [
+        "characters",
+        55
+      ],
+      [
+        "actor",
+        54
+      ],
+      [
+        "ending",
+        53
+      ],
+      [
+        "really",
+        49
+      ],
+      [
+        "director",
+        47
+      ],
+      [
+        "script",
+        45
+      ],
+      [
+        "quite",
+        43
+      ],
+      [
+        "plot",
+        39
+      ],
+      [
+        "story",
+        34
+      ],
+      [
+        "scene",
+        32
+      ],
+      [
+        "acting",
+        30
+      ],
+      [
+        "touching",
+        16
+      ],
+      [
+        "amazing",
+        15
+      ],
+      [
+        "masterpiece",
+        13
+      ],
+      [
+        "loved",
+        13
+      ],
+      [
+        "fantastic",
+        13
+      ],
+      [
+        "great",
+        11
+      ],
+      [
+        "superb",
+        10
+      ],
+      [
+        "enjoyable",
+        9
+      ],
+      [
+        "wonderful",
+        9
+      ]
+    ]
+  }
+}

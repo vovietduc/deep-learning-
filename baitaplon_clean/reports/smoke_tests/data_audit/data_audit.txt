@@ -1,0 +1,12 @@
+DATA AUDIT: FAIL
+root: C:\Users\Admin\AppData\Local\Temp\imdb_smoke_4_s1j2v1\aclImdb
+subset mode: False
+
+[PASS] structure     train/test x neg/pos directories found
+[FAIL] counts        expected 12500 per class; mismatches={'train/neg': 40, 'train/pos': 40, 'test/neg': 40, 'test/pos': 40}
+[PASS] balance       neg == pos in every split
+[PASS] empty         no empty files
+[PASS] encoding      all files are valid UTF-8
+[PASS] label_rating  ratings match folders (neg<=4, pos>=7)
+[PASS] duplicates    no duplicated texts inside train
+[PASS] train_test    no train/test overlap

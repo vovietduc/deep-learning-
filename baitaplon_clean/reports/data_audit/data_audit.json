@@ -1,0 +1,120 @@
+{
+  "root": "data\\raw\\aclImdb",
+  "subset_mode": false,
+  "overall": "PASS",
+  "failed_checks": [],
+  "warnings": [
+    "duplicates",
+    "train_test"
+  ],
+  "counts": {
+    "train": {
+      "neg": 12500,
+      "pos": 12500
+    },
+    "test": {
+      "neg": 12500,
+      "pos": 12500
+    }
+  },
+  "unsup_files": 50000,
+  "checks": [
+    {
+      "name": "structure",
+      "status": "PASS",
+      "detail": "train/test x neg/pos directories found"
+    },
+    {
+      "name": "counts",
+      "status": "PASS",
+      "detail": "12500 reviews per class/split",
+      "counts": {
+        "train": {
+          "neg": 12500,
+          "pos": 12500
+        },
+        "test": {
+          "neg": 12500,
+          "pos": 12500
+        }
+      }
+    },
+    {
+      "name": "balance",
+      "status": "PASS",
+      "detail": "neg == pos in every split"
+    },
+    {
+      "name": "empty",
+      "status": "PASS",
+      "detail": "no empty files",
+      "files": []
+    },
+    {
+      "name": "encoding",
+      "status": "PASS",
+      "detail": "all files are valid UTF-8",
+      "files": []
+    },
+    {
+      "name": "label_rating",
+      "status": "PASS",
+      "detail": "ratings match folders (neg<=4, pos>=7)",
+      "files": []
+    },
+    {
+      "name": "duplicates",
+      "status": "WARN",
+      "detail": "92 duplicated review texts inside train",
+      "examples": [
+        [
+          "train/neg/10089_1.txt",
+          "train/neg/10108_1.txt"
+        ],
+        [
+          "train/neg/10179_1.txt",
+          "train/neg/10180_1.txt"
+        ],
+        [
+          "train/neg/10329_1.txt",
+          "train/neg/278_1.txt"
+        ],
+        [
+          "train/neg/10330_1.txt",
+          "train/neg/279_1.txt"
+        ],
+        [
+          "train/neg/10331_2.txt",
+          "train/neg/280_2.txt"
+        ]
+      ]
+    },
+    {
+      "name": "train_test",
+      "status": "WARN",
+      "detail": "123 review texts appear in both train and test",
+      "examples": [
+        [
+          "train/pos/2405_10.txt",
+          "test/pos/9865_10.txt"
+        ],
+        [
+          "train/neg/10394_3.txt",
+          "test/neg/3886_3.txt"
+        ],
+        [
+          "train/neg/9471_1.txt",
+          "test/neg/12329_1.txt"
+        ],
+        [
+          "train/neg/9455_1.txt",
+          "test/neg/12313_1.txt"
+        ],
+        [
+          "train/neg/10208_3.txt",
+          "test/neg/1542_3.txt"
+        ]
+      ]
+    }
+  ]
+}
