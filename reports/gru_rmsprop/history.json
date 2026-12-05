@@ -1,0 +1,141 @@
+{
+  "model": "gru",
+  "name": "gru_rmsprop",
+  "optimizer": "rmsprop",
+  "learning_rate": 0.001,
+  "momentum": 0.0,
+  "n_parameters": 2659201,
+  "n_train": 20000,
+  "n_val": 5000,
+  "vocab_size": 20000,
+  "best_epoch": 5,
+  "best_val_loss": 0.48119173822402955,
+  "best_val_acc": 0.8218,
+  "epochs_run": 8,
+  "amp_requested": true,
+  "amp_enabled": true,
+  "device": "cuda",
+  "config": {
+    "name": "gru_rmsprop",
+    "seed": 42,
+    "data": {
+      "raw_dir": "data/raw/aclImdb",
+      "processed_dir": "data/processed",
+      "val_ratio": 0.2,
+      "max_length": 384,
+      "min_freq": 2,
+      "max_vocab_size": 20000,
+      "lowercase": true,
+      "keep_punctuation": true,
+      "padding": "post",
+      "truncating": "post",
+      "limit_per_class": null
+    },
+    "model": {
+      "type": "gru",
+      "embedding_dim": 128,
+      "hidden_dim": 128,
+      "num_layers": 1,
+      "dropout": 0.5,
+      "bidirectional": false,
+      "freeze_embeddings": false
+    },
+    "train": {
+      "epochs": 10,
+      "batch_size": 64,
+      "optimizer": "rmsprop",
+      "learning_rate": 0.001,
+      "momentum": 0.0,
+      "weight_decay": 0.0,
+      "grad_clip": 1.0,
+      "early_stopping_patience": 3,
+      "num_workers": 0,
+      "device": "auto",
+      "tensorboard": true,
+      "amp": true
+    },
+    "baseline": {
+      "max_features": 50000,
+      "ngram_max": 2,
+      "C": 1.0,
+      "max_iter": 1000
+    },
+    "models_dir": "models",
+    "runs_dir": "runs",
+    "reports_dir": "reports"
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.6559784358024597,
+      "train_acc": 0.60235,
+      "val_loss": 0.6845925275802612,
+      "val_acc": 0.639,
+      "lr": 0.001,
+      "seconds": 19.71
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.5743588426589966,
+      "train_acc": 0.70885,
+      "val_loss": 0.6419801404953003,
+      "val_acc": 0.6974,
+      "lr": 0.001,
+      "seconds": 12.08
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.507373286485672,
+      "train_acc": 0.7619,
+      "val_loss": 0.6610416791915894,
+      "val_acc": 0.7392,
+      "lr": 0.001,
+      "seconds": 11.83
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.4413888388633728,
+      "train_acc": 0.80635,
+      "val_loss": 0.6160118042469025,
+      "val_acc": 0.7646,
+      "lr": 0.001,
+      "seconds": 11.92
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.38266434159278867,
+      "train_acc": 0.8352,
+      "val_loss": 0.48119173822402955,
+      "val_acc": 0.8218,
+      "lr": 0.001,
+      "seconds": 12.11
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.33625857625007627,
+      "train_acc": 0.8569,
+      "val_loss": 0.5944963688850403,
+      "val_acc": 0.8162,
+      "lr": 0.001,
+      "seconds": 11.79
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.30283490109443667,
+      "train_acc": 0.8756,
+      "val_loss": 0.5246077181577683,
+      "val_acc": 0.83,
+      "lr": 0.001,
+      "seconds": 11.48
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.27515706717967986,
+      "train_acc": 0.8878,
+      "val_loss": 0.4830245061993599,
+      "val_acc": 0.845,
+      "lr": 0.001,
+      "seconds": 11.51
+    }
+  ]
+}

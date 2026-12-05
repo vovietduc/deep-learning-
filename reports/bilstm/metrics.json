@@ -1,0 +1,71 @@
+{
+  "accuracy": 0.79028,
+  "precision": 0.7592711682743837,
+  "recall": 0.85008,
+  "f1": 0.802113606340819,
+  "specificity": 0.73048,
+  "support": 25000,
+  "TP": 10626,
+  "FP": 3369,
+  "TN": 9131,
+  "FN": 1874,
+  "roc_auc": 0.8857249312,
+  "threshold": 0.5,
+  "meta": {
+    "model": "bilstm",
+    "n_test": 25000,
+    "best_epoch": 5,
+    "best_val_acc": 0.7898,
+    "model_config": {
+      "vocab_size": 20000,
+      "embedding_dim": 128,
+      "hidden_dim": 128,
+      "num_layers": 1,
+      "dropout": 0.5,
+      "rnn_type": "lstm",
+      "bidirectional": true,
+      "pad_idx": 0,
+      "freeze_embeddings": false
+    },
+    "n_parameters": 2824449,
+    "train_config": {
+      "epochs": 10,
+      "batch_size": 64,
+      "learning_rate": 0.001,
+      "weight_decay": 0.0,
+      "grad_clip": 1.0,
+      "early_stopping_patience": 3,
+      "num_workers": 0,
+      "device": "auto",
+      "tensorboard": true,
+      "amp": true
+    }
+  },
+  "error_rate_by_length": [
+    {
+      "range": "0-100",
+      "n": 3091,
+      "error_rate": 0.1653
+    },
+    {
+      "range": "100-200",
+      "n": 11744,
+      "error_rate": 0.1977
+    },
+    {
+      "range": "200-400",
+      "n": 7018,
+      "error_rate": 0.2186
+    },
+    {
+      "range": "400-800",
+      "n": 2726,
+      "error_rate": 0.2755
+    },
+    {
+      "range": "800-inf",
+      "n": 421,
+      "error_rate": 0.2969
+    }
+  ]
+}

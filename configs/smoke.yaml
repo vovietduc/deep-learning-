@@ -1,0 +1,18 @@
+# Smoke run: subset rất nhỏ, 1-2 epoch, chỉ để kiểm tra code chạy thông (KHÔNG phải kết quả báo cáo).
+name: smoke
+reports_dir: reports/smoke_tests
+seed: 42
+data:
+  limit_per_class: 100
+  max_length: 128
+  min_freq: 1
+  max_vocab_size: 5000
+model:
+  type: lstm
+  embedding_dim: 32
+  hidden_dim: 32
+train:
+  epochs: 2
+  batch_size: 16
+  device: cpu
+  tensorboard: false

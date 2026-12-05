@@ -1,0 +1,31 @@
+# Cấu hình so sánh Optimizer: GRU + Adam
+name: gru_adam
+seed: 42
+data:
+  raw_dir: data/raw/aclImdb
+  processed_dir: data/processed
+  val_ratio: 0.2
+  max_length: 384
+  min_freq: 2
+  max_vocab_size: 20000
+  lowercase: true
+  keep_punctuation: true
+  padding: post
+  truncating: post
+model:
+  type: gru
+  embedding_dim: 128
+  hidden_dim: 128
+  num_layers: 1
+  dropout: 0.5
+train:
+  epochs: 10
+  batch_size: 64
+  optimizer: adam
+  learning_rate: 0.001
+  momentum: 0.0
+  grad_clip: 1.0
+  early_stopping_patience: 3
+  device: auto
+  tensorboard: true
+  amp: true
